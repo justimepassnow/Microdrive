@@ -47,3 +47,10 @@ outputs/
 *-job.gbrjob
 fabrication-toolkit-options.json
 panel.json
+
+# Build artifacts
+*.map
+
+# KiCad additional autosave files
+*_autosave-*
+#auto_saved_files#

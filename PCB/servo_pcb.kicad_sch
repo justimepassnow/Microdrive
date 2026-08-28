@@ -970,6 +970,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SL75BL33SE:SL75BL33SE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SL75BL33SE"
+				(at 5.08 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.slkoric.com/upload/file/20240819/1.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3.3V 150mA Positive Fixed LDO Voltage Regulator, 36V max input, SOT-23-5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SL75BL33SE_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SL75BL33SE_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mm32g0001a1t:MM32G0001"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1745,135 +1900,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "sl7533-3:SL7533-3"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -5.08 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "SL7533-3"
-				(at 5.08 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right bottom)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 -8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "100mA Low Dropout Linear Regulator, 3.3V, SOT-23"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "LDO, Linear Regulator, 3.3V"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SL7533-3_0_1"
-				(rectangle
-					(start -5.08 3.81)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "SL7533-3_1_1"
-				(pin power_in line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 102.87 12.065)
@@ -2265,6 +2291,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 38.1) (xy 40.64 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "123cedf5-a5dc-4a5e-bc73-0a07aa699736")
+	)
+	(wire
+		(pts
 			(xy 25.4 82.55) (xy 24.13 82.55)
 		)
 		(stroke
@@ -2575,7 +2611,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 40.64) (xy 48.26 40.64)
+			(xy 40.64 38.1) (xy 48.26 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2775,6 +2811,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 38.1) (xy 69.85 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bc1d99-f352-4944-9392-182a87b6d273")
+	)
+	(wire
+		(pts
 			(xy 132.08 81.28) (xy 152.4 81.28)
 		)
 		(stroke
@@ -2895,7 +2941,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 40.64) (xy 63.5 40.64)
+			(xy 69.85 38.1) (xy 63.5 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3217,7 +3263,7 @@
 				)
 			)
 		)
-		(property "Value" "-VE"
+		(property "Value" "GND"
 			(at 120.396 109.22 90)
 			(effects
 				(font
@@ -3879,7 +3925,7 @@
 				)
 			)
 		)
-		(property "Value" "M2"
+		(property "Value" "GND"
 			(at 125.73 167.6401 90)
 			(effects
 				(font
@@ -3995,6 +4041,83 @@
 		)
 	)
 	(symbol
+		(lib_id "SL75BL33SE:SL75BL33SE")
+		(at 55.88 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "520b7b46-a7a2-42fe-814f-e3ef550dd22f")
+		(property "Reference" "U2"
+			(at 55.88 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SL75BL33SE"
+			(at 55.88 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 55.88 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.slkoric.com/upload/file/20240819/1.pdf"
+			(at 55.88 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3.3V 150mA Positive Fixed LDO Voltage Regulator, 36V max input, SOT-23-5"
+			(at 55.88 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "e56be599-2547-4c30-857f-f7e2efbb001e")
+		)
+		(pin "5"
+			(uuid "dbdda40f-4f53-4171-afb8-286f8691ac36")
+		)
+		(pin "2"
+			(uuid "7e4a5bf0-3c13-4367-96b6-023533694566")
+		)
+		(pin "4"
+			(uuid "9e04a7d3-cefe-49c1-ad08-26f0e915ff7e")
+		)
+		(pin "1"
+			(uuid "21751ee5-6568-4dc7-909e-a31d59b257ea")
+		)
+		(instances
+			(project ""
+				(path "/f955b7e3-ec05-4e3b-9126-024a50ea333b"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 152.4 127 0)
 		(unit 1)
@@ -4077,7 +4200,7 @@
 				)
 			)
 		)
-		(property "Value" "M2"
+		(property "Value" "VCC"
 			(at 125.73 170.1801 90)
 			(effects
 				(font
@@ -4296,7 +4419,7 @@
 				)
 			)
 		)
-		(property "Value" "SWCLK"
+		(property "Value" "CLK"
 			(at 119.634 99.06 90)
 			(effects
 				(font
@@ -4567,7 +4690,7 @@
 				)
 			)
 		)
-		(property "Value" "+VE"
+		(property "Value" "3.3V"
 			(at 120.396 93.98 90)
 			(effects
 				(font
@@ -5519,7 +5642,7 @@
 				)
 			)
 		)
-		(property "Value" "SWIO"
+		(property "Value" "DATA"
 			(at 120.142 104.394 90)
 			(effects
 				(font
@@ -5697,77 +5820,6 @@
 			(project ""
 				(path "/f955b7e3-ec05-4e3b-9126-024a50ea333b"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sl7533-3:SL7533-3")
-		(at 55.88 40.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0719769-75a5-43bd-a1ce-b48c56709bd5")
-		(property "Reference" "U2"
-			(at 55.88 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SL7533-3"
-			(at 55.88 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 55.88 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "100mA Low Dropout Linear Regulator, 3.3V, SOT-23"
-			(at 55.88 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "4eddeb5b-afa1-463d-bb88-88b454364fe6")
-		)
-		(pin "1"
-			(uuid "02f357e0-136b-46e7-912b-709890f04c59")
-		)
-		(pin "2"
-			(uuid "97016320-726a-440d-9459-9bf882905251")
-		)
-		(instances
-			(project ""
-				(path "/f955b7e3-ec05-4e3b-9126-024a50ea333b"
-					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -6188,7 +6240,7 @@
 				)
 			)
 		)
-		(property "Value" "M2"
+		(property "Value" "DATA"
 			(at 125.73 165.1001 90)
 			(effects
 				(font
