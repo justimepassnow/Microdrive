@@ -8,6 +8,25 @@
 
 ---
 
+## 💡 The Why, Who, and When
+
+μDrive isn't meant to replace every hobby servo. Its goal is to get as much information and control out of each motor as possible — adding position, velocity, torque, and live feedback to every servo and running multiple servos in parallel.
+
+### Why bother instead of using a normal servo?
+* **Skip it if** you only need 1, 2, or a few servos to simply move to a given angle. Standard PWM hobby servos are simpler and all you need.
+* **Use μDrive if** you are driving many servos and need **speed/velocity control**, **torque control**, and **real position feedback** instead of blind position commands.
+
+### When to use it
+* **Many servos & cleaner wiring:** Instead of running individual PWM signal wires to every motor, all μDrive boards share a single-wire UART bus.
+* **Multi-dimensional control:** You need live telemetry (actual position, speed, current/torque) and parallel control across multiple axes.
+* **Custom motors or drop-in upgrades:** You want smart-servo behavior on any brushed DC motor or inside an MG996-sized servo housing.
+
+### Who is this for?
+* **Robotics and animatronics builders** creating multi-joint mechanisms (arms, walkers, gimbals) where PWM wire clutter and lack of feedback hold the project back.
+* **Makers and engineers** who want smart-servo capabilities (bus networking, PID tuning, closed-loop feedback) at a fraction of commercial smart-servo cost.
+
+---
+
 ## ✨ Features
 
 * **Universal DC Motor Support:** Works with standard DC brushed motors (within the limits of the onboard motor driver).
