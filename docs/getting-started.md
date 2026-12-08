@@ -12,7 +12,7 @@ A step-by-step guide to flashing the servo board, wiring up a master controller,
 |---|---|
 | **Raspberry Pi Pico** | Used first as a programmer, then re-flashed as the master MCU |
 | **μDrive board** | The MM32G0001-based servo controller PCB |
-| **DC motor with potentiometer** | Any brushed DC motor within the driver limits (e.g., ≤ 7.5V / 1.5A for the MG996 board, or ≤ 18V / 5A for the Servo Board) |
+| **DC motor with potentiometer** | Any brushed DC motor within the driver limits (e.g., ≤ 8.4V / 1.4A for the MG996 board with MX512H, ≤ 7.5V with BDR6121H, or ≤ 18V / 5A for the Servo Board) |
 | **External power supply** | Suitable voltage for your motor and board (do **not** power the motor from the microcontroller's 3V3/5V pin) |
 | **Jumper wires** | At least 4 for SWD programming + 3 for the servo bus |
 | **Pull-up resistor** | 1 kΩ – 10 kΩ (4.7 kΩ recommended) for the single-wire data bus |

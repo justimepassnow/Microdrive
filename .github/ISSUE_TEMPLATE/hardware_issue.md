@@ -11,7 +11,7 @@ Describe the hardware issue or improvement.
 
 ## Board Variant
 - [ ] Servo Board (CP2119)
-- [ ] MG996 Drop-in Board (BDR6121H)
+- [ ] MG996 Drop-in Board (MX512H / BDR6121H)
 - [ ] Both
 
 ## Category

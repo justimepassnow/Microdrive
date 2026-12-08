@@ -53,11 +53,14 @@ A comprehensive documentation suite is available in the [docs](docs/) directory:
 
 | Feature | Servo Board | MG996 Drop-in Board |
 |---|---|---|
-| **Motor Driver** | CP2119 | BDR6121H |
+| **Motor Driver** | CP2119 | MX512H *(also supports BDR6121H)* |
 | **Form Factor** | Standard — attach to any DC motor | Drop-in replacement for MG996R servo |
-| **Operating Voltage** | Up to 18V max | Up to 7.5V max |
-| **Current Rating** | 5A continuous | 1.5A continuous / 3A peak |
+| **Operating Voltage** | Up to 18V max | Up to 8.4V max *(7.5V max with BDR6121H)* |
+| **Current Rating** | 5A continuous | 1.4A continuous / 3A peak |
 | **PCB Files** | [servo_pcb](PCB/) | [servo_pcb_mg99x](PCB/) |
+
+> [!NOTE]
+> The MG996 Drop-in Board was updated from **BDR6121H** (7.5V max) to **MX512H** (up to 8.4V). Because of the pinout difference, a PCB routed for **MX512H** can use either **MX512H** or **BDR6121H**, but an older **BDR6121H** PCB cannot use **MX512H**.
 
 ### Board Layouts
 <p align="center">

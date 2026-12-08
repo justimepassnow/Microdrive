@@ -10,12 +10,15 @@ Microdrive ships as **two PCB variants**. Both share the same MCU, voltage regul
 
 | | Servo Board | MG996 Drop-in Board |
 |---|---|---|
-| **Motor Driver** | CP2119 | BDR6121H |
+| **Motor Driver** | CP2119 | MX512H *(also supports BDR6121H)* |
 | **Form Factor** | Standard — attach to any DC brushed motor | Drop-in replacement for MG996R servo |
-| **Operating Voltage** | Up to 18V max | Up to 7.5V max |
-| **Current Rating** | 5A continuous | 1.5A continuous / 3A peak |
+| **Operating Voltage** | Up to 18V max | Up to 8.4V max *(7.5V max with BDR6121H)* |
+| **Current Rating** | 5A continuous | 1.4A continuous / 3A peak |
 | **Schematic** | `servo_pcb.kicad_sch` | `servo_pcb_mg99x.kicad_sch` |
 | **PCB Layout** | `servo_pcb.kicad_pcb` | `servo_pcb_mg99x.kicad_pcb` |
+
+> [!NOTE]
+> The MG996 Drop-in Board was updated from **BDR6121H** (7.5V max) to **MX512H** (up to 8.4V). A PCB designed for **MX512H** works with both **MX512H** and **BDR6121H**, whereas the reverse is not true (a **BDR6121H** PCB cannot accept **MX512H**).
 
 > [!TIP]
 > Both boards run identical firmware. Choose the variant that fits your mechanical design — or use the Servo Board as a universal motor controller.
@@ -71,7 +74,7 @@ Microdrive ships as **two PCB variants**. Both share the same MCU, voltage regul
 |---|---|---|---|
 | U1 | TSSOP-20 | MM32G0001 | MCU |
 | U2 | SOT-23 | SL7533-3 | 3.3V LDO Regulator |
-| U3 | SOIC-8 | BDR6121H *(MG996)* / CP2119 *(Servo Board)* | Motor Driver |
+| U3 / U6 | SOIC-8 | MX512H *(MG996, or BDR6121H)* / CP2119 *(Servo Board)* | Motor Driver |
 | U4 | SOT-23-5 | INA180A2 | Current Sense Amplifier |
 | U5 | SOIC-8 | AS5600 | I2C Magnetic Encoder *(optional)* |
 | R1 | 2512 | 0.01Ω | Current Sense Shunt Resistor |
@@ -117,6 +120,7 @@ All hardware design files are located in the [`PCB/`](../PCB/) directory of the 
 |---|---|
 | `mm32g0001a1t.kicad_sym` | MM32G0001 MCU |
 | `BDR6121H.kicad_sym` | BDR6121H motor driver |
+| `MX512H.kicad_sym` | MX512H motor driver |
 | `CP2119L.kicad_sym` | CP2119 motor driver |
 | `AS5600.kicad_sym` | AS5600 magnetic encoder |
 | `sl7533-3.kicad_sym` | SL7533-3 voltage regulator |

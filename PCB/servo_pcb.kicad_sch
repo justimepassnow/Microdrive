@@ -2013,6 +2013,16 @@
 		)
 		(uuid "89cc4bf8-0eb5-4640-9279-b5e2b2a17e73")
 	)
+	(text "connect only \nto reset "
+		(exclude_from_sim no)
+		(at 179.578 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "916d6d33-23cf-4bb7-bb6a-b3c93fb0641a")
+	)
 	(text "MCU:The angle measurement can be done \nwith either a pot or hall sensor like \nas5600 through i2c"
 		(exclude_from_sim no)
 		(at 127 74.422 0)
@@ -2271,6 +2281,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 114.3) (xy 180.34 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f405ac4-d055-4c34-a7f8-602a49188d19")
+	)
+	(wire
+		(pts
 			(xy 66.04 107.95) (xy 76.2 107.95)
 		)
 		(stroke
@@ -2328,6 +2348,16 @@
 			(type default)
 		)
 		(uuid "2006450e-8bd4-4e09-9f77-fd88b7c9ad3e")
+	)
+	(wire
+		(pts
+			(xy 180.34 114.3) (xy 180.34 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2370b563-96e6-424a-ad73-c23b17a5fcbb")
 	)
 	(wire
 		(pts
@@ -3018,6 +3048,16 @@
 			(type default)
 		)
 		(uuid "e1600608-7a08-496b-bd51-7982268201ce")
+	)
+	(wire
+		(pts
+			(xy 152.4 127) (xy 172.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6ba49b2-ff75-41aa-89c4-fabe2f3ae053")
 	)
 	(wire
 		(pts
@@ -6082,6 +6122,73 @@
 			(project "servo_pcb"
 				(path "/f955b7e3-ec05-4e3b-9126-024a50ea333b"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 176.53 127 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e3d7b49d-41ac-4f66-b834-6d51e132c4cc")
+		(property "Reference" "rset1"
+			(at 176.276 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 176.53 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 176.53 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "69b64397-feab-4a91-a2ca-d6857e79e335")
+		)
+		(pin "1"
+			(uuid "47abd8ec-03d2-45d8-b29c-af1edc605606")
+		)
+		(instances
+			(project "servo_pcb"
+				(path "/f955b7e3-ec05-4e3b-9126-024a50ea333b"
+					(reference "rset1")
 					(unit 1)
 				)
 			)

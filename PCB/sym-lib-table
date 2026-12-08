@@ -6,4 +6,5 @@
   (lib (name "AS5600")(type "KiCad")(uri "${KIPRJMOD}/AS5600.kicad_sym")(options "")(descr ""))
   (lib (name "CP2119L")(type "KiCad")(uri "${KIPRJMOD}/CP2119L.kicad_sym")(options "")(descr ""))
   (lib (name "SL75BL33SE")(type "KiCad")(uri "${KIPRJMOD}/SL75BL33SE.kicad_sym")(options "")(descr ""))
+  (lib (name "MX512H")(type "KiCad")(uri "${KIPRJMOD}/MX512H.kicad_sym")(options "")(descr ""))
 )
